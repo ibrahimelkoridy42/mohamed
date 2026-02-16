@@ -1,0 +1,23 @@
+[
+    {
+        "user_id": null,
+        "username": "unknown",
+        "action": "logout",
+        "timestamp": "2026-02-11 20:10:35",
+        "ip": "::1"
+    },
+    {
+        "user_id": null,
+        "username": "unknown",
+        "action": "logout",
+        "timestamp": "2026-02-11 20:10:43",
+        "ip": "::1"
+    },
+    {
+        "user_id": null,
+        "username": "unknown",
+        "action": "logout",
+        "timestamp": "2026-02-11 20:18:22",
+        "ip": "::1"
+    }
+]
